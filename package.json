@@ -1,0 +1,29 @@
+{
+  "name": "moneytrail-uk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-first UK source-of-funds and compliance pack organiser.",
+  "license": "AGPL-3.0-only",
+  "author": "Bestprice4u247 Ltd",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "^5.2.5",
+    "jszip": "^3.10.1",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.6.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.2.4"
+  }
+}
